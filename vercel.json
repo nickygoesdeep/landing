@@ -1,8 +1,10 @@
 {
+  "redirects": [
+    { "source": "/join", "destination": "/", "permanent": false },
+    { "source": "/join/:placement", "destination": "/", "permanent": false }
+  ],
   "rewrites": [
-    { "source": "/terms", "destination": "https://sliptrack.vercel.app/terms.html" },
-    { "source": "/privacy", "destination": "https://sliptrack.vercel.app/privacy.html" },
-    { "source": "/join", "destination": "/join.html" },
-    { "source": "/join/:placement", "destination": "/join.html" }
+    { "source": "/terms", "destination": "/terms.html" },
+    { "source": "/privacy", "destination": "/privacy.html" }
   ]
 }

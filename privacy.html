@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SlipTrack</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #1a1a1a;
+      background: #ffffff;
+      padding: 32px 20px 64px;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .back-link {
+      display: inline-block;
+      margin-bottom: 32px;
+      color: #555;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .back-link:hover { color: #000; }
+    h1 {
+      font-size: 26px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .meta {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 8px;
+    }
+    .effective {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 32px;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #e5e5e5;
+      margin: 32px 0;
+    }
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-top: 36px;
+      margin-bottom: 12px;
+    }
+    h3 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-top: 20px;
+      margin-bottom: 8px;
+    }
+    p { margin-bottom: 14px; }
+    ul {
+      margin: 0 0 14px 24px;
+    }
+    ul li { margin-bottom: 6px; }
+    a { color: #1a1a1a; }
+    .notice { border: 1px solid #ccc; background: #f6f6f6; padding: 20px 20px 6px; margin-bottom: 32px; }
+    .notice h2 { margin-top: 0; }
+    .footer {
+      margin-top: 48px;
+      font-size: 13px;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a class="back-link" href="/">&#8592; Back to SlipTrack</a>
+
+    <h1>Privacy Policy</h1>
+    <p class="meta">Last Updated: January 4, 2027</p>
+    <p class="effective">Effective Date: October 27, 2026</p>
+
+    <div class="notice">
+      <h2>SlipTrack closes January 11, 2027</h2>
+      <p>The app stops working on January 11, 2027. Where this notice and the policy below differ, this notice applies.</p>
+      <ul>
+        <li><strong>Deleting your data.</strong> Until January 11 you can delete your account in the app. After that, email <a href="mailto:hello@sliptrack.net">hello@sliptrack.net</a> to have your data deleted or to get a copy of it. We respond within 30 days.</li>
+        <li><strong>What we keep.</strong> After the app closes we keep a private copy of its data, including accounts, bets and screenshots. We delete the personal data in that copy by January 31, 2028.</li>
+        <li><strong>What we delete at closing.</strong> The daily cleanup of detailed sync logs and FanDuel bet history pages stops when the app closes, so we delete any that remain at that time.</li>
+        <li><strong>What we keep longer.</strong> The record of your agreements is kept for at least 7 years, and data without an account identifier may be kept, both as described in Section 6.</li>
+      </ul>
+    </div>
+
+    <p>This Privacy Policy describes how Pilot Grape LLC ("we," "our," or "us") collects, uses, shares and stores information when you use SlipTrack. By using SlipTrack, you agree to the practices described in this policy.</p>
+
+    <hr />
+
+    <h2>1. Information We Collect</h2>
+
+    <h3>Account information</h3>
+    <p>If you sign in with Google or Apple, we receive your email address and name from your sign-in provider. With Apple, you can share a relay address instead of your email (Hide My Email), and your name only if you choose to. If you sign in with Google, the app shows your Google profile photo, which your device loads directly from Google. We do not collect passwords, phone numbers, or payment information.</p>
+
+    <h3>Beta waitlist</h3>
+    <p>If you join the beta waitlist on sliptrack.net, the form runs on Airtable, which stores what you enter, such as your email address, how you plan to sign in, whether you have an iPhone, the sportsbooks and leagues you use, whether you are 21 or older, and how you heard about SlipTrack. The form is on Airtable's website, so Airtable's privacy policy also applies to it. Your answer to the age question is your own statement; the app runs its own age check before you can use it. We use your entry to decide whom to invite to the beta and to send the invite, and we keep entries whether or not we invite you. If we invite you, your email address is given to Apple's TestFlight so Apple can send the invite. When you sign in to the beta app, your email address is added to our beta access list, which is how we give your account access. Deleting a SlipTrack account does not remove a waitlist entry; to remove yours, email <a href="mailto:hello@sliptrack.net">hello@sliptrack.net</a>.</p>
+
+    <h3>Guest access</h3>
+    <p>If you use SlipTrack as a guest (without signing in), we do not collect account information. To limit abuse of player lookups, our servers store your IP address with a count of your requests. Guests are covered by the analytics described under "Usage data and error reports" below.</p>
+
+    <h3>Bets you add</h3>
+    <p>For each bet in your account we store what the bet is: teams, players, picks, lines, odds, stake, sportsbook, and result. Bets come into your account in two ways.</p>
+    <p><strong>Screenshot import.</strong> When you import a bet slip, you upload a screenshot from a sportsbook. We store:</p>
+    <ul>
+      <li>The original screenshot image in our secure cloud storage</li>
+      <li>The structured bet data read from that image (teams, players, odds, wager amounts, outcomes)</li>
+      <li>Metadata about the import (timestamp, sportsbook detected, confidence score)</li>
+    </ul>
+    <p><strong>SlipSync (sportsbook sync).</strong> If you agree to SlipSync and connect a sportsbook, you sign in on the sportsbook's own website inside the app. SlipTrack does not receive or store your sportsbook password. Once you are signed in, the app reads your bet history from the sportsbook and sends it to our servers, where we turn it into bets in your account. For each synced bet we also keep the sportsbook's bet ID and a copy of selected fields from the sportsbook's record (such as stake, odds, selections and player names) to improve how we read sportsbook data. Syncs made before October 12, 2026 may have kept a fuller copy of the sportsbook's record. For sportsbooks we are still adding (currently FanDuel), the app sends your bet history pages to our servers, which keep only reviewed bet fields, plus request details such as the page address, the time and your sportsbook region (for example, your state), and store them to build that support; a daily cleanup deletes them once they are 90 days old. For each sync we keep a detailed log (its status, error codes and a filtered copy of the synced bets), which a daily cleanup deletes once it is 90 days old, and a summary (counts, error codes, and the sportsbook's bet ID of any bet that failed to import) while your account exists. The sportsbook's sign-in session stays in the app on your device. Signing out of sportsbooks or out of SlipTrack clears the sportsbook's cookies; if that fails, the app clears them before the next sportsbook connection. A sportsbook that keeps its sign-in elsewhere in the app's browser storage may stay signed in.</p>
+
+    <h3>Bookies</h3>
+    <p>If you agree to share in Bookies, members of booths you create or join see your open bets (picks, players, lines, teams and game, odds, stake, sportsbook, the sportsbook's market text and live progress) and your overall record (wins, win rate and profit across your settled bets; the win rate counts only wins and losses). When you remove a bet, we keep a copy of it until you delete your account. If the bet was settled, its result stays in your Bookies record unless it matches another bet in your record; settled bets removed before this change on October 27, 2026 don't count. Removing an open bet takes it out of Bookies. They see you as "Member" and a number, never your name or email; the app receives an internal account number for each member. Booth members also see the booth's name, emoji and invite code. If you have not agreed, members still see that you are in the booth, but not your bets or record.</p>
+    <p>If you block a member, you and that member no longer see each other's bets. If you report a booth or a member, we store the reason, any note you add, the booth's name and the accounts involved, so we can review it.</p>
+
+    <h3>Bug reports and feedback</h3>
+    <p>When you report a bug, we store what you write, the page and feature area, your device, app version and build, and, if you are signed in, a link to your most recent import and bet. If you are signed in, the text of your report is sent to Anthropic to sort it by severity. Our team is notified in Discord with the severity, area, page, device, app version and a report number, not the text of your report.</p>
+    <p>If you send feedback through TestFlight, Apple shares with us your feedback email address, your comment, your device and OS version, the build, and a link to any crash log.</p>
+
+    <h3>AI Insight</h3>
+    <p>When you ask for an AI Insight on a settled bet, we send Anthropic that bet (type, legs, players and picks, lines, sportsbook, stake, odds and result) and your 20 most recently settled bets (type, number of legs, prop types, sportsbook, stake and result). We do not send your name or email.</p>
+
+    <h3>Usage data and error reports</h3>
+    <p>After you confirm your age and accept the Terms, whether or not you sign in, our analytics provider PostHog receives device and session identifiers, your OS and version, device type, screen size, time zone, app version, and a set of in-app events (for example, that an import finished). Once you sign in, it also receives your internal account number. PostHog is set to anonymize IP addresses.</p>
+    <p>Before you confirm your age, PostHog receives only anonymous crash reports (the type of error and where in the code it happened), with no account, device or contact identifier.</p>
+    <p>Our error monitor, Sentry, receives error reports from the app and from our servers. They describe what went wrong and can include your internal account number and, for some sign-in and access errors, your email address.</p>
+
+    <h3>Session recordings</h3>
+    <p>To find bugs and improve performance, the app can record how you use its screens (taps, scrolls and which screens you visit). Text on screen and anything you type is masked, images are hidden, and network content is not recorded. Recordings are processed by PostHog, our analytics provider, and deleted after 30 days.</p>
+
+    <h3>Age check and agreements</h3>
+    <p>We ask your date of birth to confirm you are 21 or older. We keep only the result, the date it was checked and the method, never your date of birth. We record which version of the Terms and Privacy Policy you accepted and when, whether you agreed to SlipSync and to Bookies sharing, and the sportsbooks you choose.</p>
+
+    <h3>Stored on your device</h3>
+    <p>The app keeps some records on your device: your sign-in session, analytics identifiers, your onboarding progress and age-check result, the Terms and Privacy Policy versions you accepted, your league preference, your SlipSync settings, the account that last signed in to a sportsbook, pending sync-attempt records, and the time of your last sync for each sportsbook. If an age check fails on a device, the app blocks the whole device, including other accounts and guest mode, for 24 hours, and keeps a 24-hour block on that account on the device. After the block ends, the stored account number can stay on the device until the next time an account is blocked on that device, or until the app is deleted.</p>
+
+    <hr />
+
+    <h2>2. How We Use Your Information</h2>
+
+    <h3>To provide the service</h3>
+    <p>Your bet data is used to display your bet history, track live game outcomes, settle bets automatically, and, if you agree, share your bets with your Bookies booths.</p>
+
+    <h3>To improve the service</h3>
+    <p>Bet slip screenshots you import and the sportsbook records kept from SlipSync may be used to improve how SlipTrack reads bets. For example, a screenshot of a BetMGM parlay slip helps us train our system to better recognize and read similar slips in the future. This is the primary purpose of retaining screenshot images. To test changes, we may send stored screenshots to Anthropic again, and we may save copies of read slips (picks, odds, stake and sportsbook, without your account) as test cases in our private code repository on GitHub. Market names from synced bets, without any account information, are sent to Anthropic to match them to the markets SlipTrack supports.</p>
+    <p>We may use or share de-identified or aggregated information that cannot reasonably be linked to you, for example to build industry reports or data products.</p>
+    <p>We do not sell your personal data, and we do not share it for advertising.</p>
+
+    <h3>To monitor service health</h3>
+    <p>Error and performance data is used to identify and fix bugs, monitor uptime, and maintain service reliability. Automated alerts to our team in Discord can include internal record numbers (for example, bet IDs) and automated summaries of error reports. We may send error report titles to Anthropic to help triage them.</p>
+
+    <hr />
+
+    <h2>3. Data Storage and Retention</h2>
+    <p>Your data is stored in Supabase, a secure cloud database provider, and the service is hosted on Vercel. Bet slip screenshots are stored in Supabase Storage.</p>
+    <p>We keep your account data while your account exists. Deleting your account removes it as described in Section 6. Some data has a set retention period:</p>
+    <ul>
+      <li>Session recordings: 30 days</li>
+      <li>FanDuel bet history pages collected by SlipSync, and detailed sync logs: deleted by a daily cleanup once 90 days old</li>
+      <li>The on-device age-check block: 24 hours for the device and the account (the stored account number can remain on the device after that, as described in Section 1)</li>
+      <li>The record of your agreements after you delete your account: at least 7 years (see Section 6)</li>
+    </ul>
+    <p>We have not yet set deletion periods for other records, such as error reports, bug reports from guests, guest records containing IP addresses, and beta waitlist entries. We are setting them and will update this policy when we do.</p>
+
+    <hr />
+
+    <h2>4. Data Sharing</h2>
+    <p>We do not sell, rent, or trade your personal information to third parties.</p>
+    <p>We share data with:</p>
+    <ul>
+      <li><strong>Service providers</strong> that process data for us to run SlipTrack: Supabase (database, file storage and sign-in), Vercel (hosting), Anthropic (slip reading, AI Insight, sorting bug reports, triaging error reports and matching market names), PostHog (product analytics, crash reports and session recordings), Sentry (error monitoring), GitHub (our private code repository, including test slips without your account, and internal issue tracking that records bug-report numbers and device details), Discord (internal team alerts as described in Sections 1 and 2), and Airtable (the beta waitlist)</li>
+      <li><strong>Other SlipTrack users</strong>, only in Bookies booths you create or join and only after you agree to share (see Section 1)</li>
+      <li><strong>Sportsbooks</strong>, when you use SlipSync: the app requests your bet history from the sportsbook using your signed-in session</li>
+      <li><strong>Apple and Google</strong>, for sign-in; with Apple, we also ask Apple to revoke SlipTrack's access when you delete your account</li>
+      <li><strong>Legal authorities</strong> if required by law, court order, or to protect the rights and safety of Pilot Grape LLC or its users</li>
+    </ul>
+
+    <hr />
+
+    <h2>5. Third-Party Services</h2>
+    <p>SlipTrack integrates with the following third-party services:</p>
+    <ul>
+      <li><strong>Google Sign-In and Sign in with Apple</strong>: for sign-in. Subject to Google's and Apple's privacy policies.</li>
+      <li><strong>Anthropic Claude API</strong>: reads bet slip screenshots, writes AI Insights, sorts bug reports by severity, helps triage error reports, and matches market names, as described in Sections 1 and 2.</li>
+      <li><strong>Sportsbooks (SlipSync)</strong>: what you do on a sportsbook's website is subject to that sportsbook's privacy policy.</li>
+      <li><strong>NHL, ESPN, MLB and The Odds API</strong>: our servers fetch game, player and odds data from them. No personal data is sent. The app loads team logos and player photos directly from ESPN, NHL and MLB image servers, which, like any website, see your device's IP address.</li>
+      <li><strong>Sentry</strong>: for error monitoring. See Section 1 for what an error report can contain.</li>
+      <li><strong>PostHog</strong>: for product analytics, crash reports and session recordings. See Section 1 for what a session recording contains.</li>
+    </ul>
+
+    <hr />
+
+    <h2>6. Your Rights and Data Deletion</h2>
+    <p>You may request access to or deletion of your personal data at any time by contacting us at: <a href="mailto:hello@sliptrack.net">hello@sliptrack.net</a></p>
+    <p>Upon a verified deletion request, we will remove or anonymize:</p>
+    <ul>
+      <li>Your account record</li>
+      <li>Your bet and leg data</li>
+      <li>Your imported bet slip screenshots</li>
+    </ul>
+    <p>Note: Guest data that stays guest-only is not associated with an identifiable user and cannot be individually retrieved or deleted. If you later sign in on the same device, PostHog links your earlier guest analytics to your account.</p>
+    <p>We will respond to deletion requests within 30 days.</p>
+
+    <h3>Deleting your account in the app</h3>
+    <p>You can delete your account directly from the app: go to Account &gt; Delete account. You'll be asked to confirm before anything is deleted. If you signed in with Apple, that confirmation also asks you to sign in with Apple again. This is required so we can revoke your Apple sign-in authorization.</p>
+    <p>Deleting your account is permanent. It removes your account and sign-in credentials, your bets and bet history, the bets created from your imported slips and sportsbook syncs, your uploaded slip and bug-report screenshots, your bug reports, your SlipSync sync records, the settings saved to your account, your Bookies group memberships, your blocks, and the reports you filed. If you created a Bookies group that still has other members, the group is handed off to another member rather than deleted; if you were its only member, the group is deleted along with it. On the device you deleted from, the app signs you out and clears the sportsbook sign-in cookies (if clearing fails, the app clears them before the next sportsbook connection); the other records it keeps on your device (Section 1), such as your SlipSync settings, league preference and onboarding record, stay there until you delete the app.</p>
+    <p>When you delete your account, we keep a record of the Terms and Privacy Policy versions you accepted, your age-check result, and your SlipSync and Bookies agreements, with the dates and the app version, for 7 years so we can respond to legal claims. We have not yet set up deleting it after that. It is linked to an internal account number and, where available, to a protected code derived from the email address your sign-in provider shared with us (with Apple's Hide My Email, that is Apple's relay address), not to the email address itself.</p>
+    <p>Parsed slip data, including sportsbook ticket identifiers contained inside the parsed JSON, is retained without any account identifier to help us improve slip reading, and the screenshot image it came from is deleted. The same applies to bets that came from SlipSync: we keep the bet data and the sportsbook's bet ID without any account identifier, and delete the copy of the sportsbook's record. We do not use this retained data to identify you. Test slips already saved in our code repository are kept.</p>
+    <p>Reports that other members filed about you are kept, with your account removed from them. Rate-limit counters for bug reports and for account deletion may keep your internal account number.</p>
+    <p>If you submitted TestFlight feedback from the same email address you sign in with, that address is removed from your feedback; your comment is kept. The beta access list keeps your email so your access, or a removal of access, still applies if you sign in again.</p>
+    <p>If you signed in with Apple, deleting your account also revokes your Apple sign-in authorization. If that revoke fails, your data is still deleted, and the app asks you to confirm with Apple again to finish deleting the account itself.</p>
+    <p>Bug reports and TestFlight comments sent before October 11, 2026 may remain in an internal feedback log and in team alerts posted to Discord at the time.</p>
+    <p>Deleting your account in the app does not yet remove analytics data held by PostHog, error reports held by Sentry, or the alerts already posted to Discord. That data is kept under those services' own retention settings; session recordings are deleted after 30 days.</p>
+    <p>Your data rows are removed immediately. If a later step of the deletion fails, the app tells you, and your sign-in account is removed when you try again. Deleting the underlying screenshot files finishes in the background, usually within 15 minutes, and failed deletions are retried. In rare cases a screenshot file can be neither deleted nor queued for another try, and it then stays in storage after your account is deleted.</p>
+
+    <hr />
+
+    <h2>7. Data Security</h2>
+    <p>We use industry-standard security practices including row-level security on all database tables, authenticated API access, and encrypted data transmission. No method of transmission or storage is 100% secure. We cannot guarantee absolute security of your data.</p>
+
+    <hr />
+
+    <h2>8. Children's Privacy</h2>
+    <p>Bet tracking features within SlipTrack are intended for users 21 years of age or older. We do not knowingly collect personal data from users under 13. If you believe a child under 13 has provided personal information through SlipTrack, contact us and we will delete it promptly.</p>
+
+    <hr />
+
+    <h2>9. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy. When we make a material change, we update the dates at the top of this page, and the app asks you to review and accept the updated policy the next time it gets the current policy version from our servers. If the app cannot reach our servers, it keeps using the last version it received until it can.</p>
+    <p><strong>Do Not Track.</strong> SlipTrack does not track you across other companies' apps or websites, and it does not respond to browser Do Not Track signals.</p>
+
+    <hr />
+
+    <h2>10. Governing Law</h2>
+    <p>This Privacy Policy is governed by the laws of the State of Wyoming. SlipTrack complies with applicable state and federal privacy laws governing its operation across the United States.</p>
+
+    <hr />
+
+    <h2>11. Contact</h2>
+    <p>For privacy questions or data requests, contact us at: <a href="mailto:hello@sliptrack.net">hello@sliptrack.net</a></p>
+
+    <div class="footer">
+      <p>Pilot Grape LLC — Wyoming</p>
+      <p>SlipTrack is a DBA of Pilot Grape LLC</p>
+    </div>
+  </div>
+</body>
+</html>
